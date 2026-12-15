@@ -13,7 +13,7 @@ const CustomProvider = ({children} : PropsWithChildren) => {
 //para authenticacion
 const {checkAuthStatus} = useAuthStore();
 
-  const {data, isLoading} = useQuery({
+  const { isLoading } = useQuery({
     queryKey: ['auth'],
     queryFn: checkAuthStatus,
     retry: false,

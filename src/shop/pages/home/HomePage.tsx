@@ -5,7 +5,7 @@ import { ProductsGrid } from "@/shop/components/ProductsGrid"
 
 export const HomePage = () => {
 
-  const {data, isLoading, isError} = useProducts();
+  const { data } = useProducts();
 
 
   return (

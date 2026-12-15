@@ -1,7 +1,5 @@
 import { AdminTitle } from "@/admin/components/AdminTitle"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
-import placeholderImage from "@/assets/product-black-backpack.jpg"
-import placeholderImage2 from "@/assets/product-black-jacket.jpg"
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router";
 import { CustomPagination } from "@/components/Custom/CustomPagination";
